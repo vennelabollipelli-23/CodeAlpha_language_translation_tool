@@ -1,0 +1,5 @@
+Flask
+music21
+numpy
+scipy
+soundfile

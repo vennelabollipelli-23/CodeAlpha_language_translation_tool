@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #17152f, #47316b);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 550px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.container > p {
+    color: #ddd;
+    margin-bottom: 25px;
+}
+
+.music-box {
+    background: white;
+    color: #222;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px #0004;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #6741a5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #4d2d83;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#status {
+    margin-top: 18px;
+    color: #6741a5;
+}
+
+#result {
+    margin-top: 25px;
+}
+
+audio {
+    width: 100%;
+    margin: 18px 0;
+}
+
+.downloads {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.downloads a {
+    flex: 1;
+    padding: 12px;
+    background: #eee8f8;
+    color: #50317e;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
